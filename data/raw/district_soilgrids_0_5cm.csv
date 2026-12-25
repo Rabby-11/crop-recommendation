@@ -1,0 +1,65 @@
+district,division,district_key,longitude,latitude,soil_ph_h2o,soil_nitrogen_g_kg,soil_organic_carbon_g_kg,sand_pct,silt_pct,clay_pct,soil_texture,soil_depth_cm,soil_spatial_method
+Bagerhat,Khulna,bagerhat,89.73739618044438,22.364596359906432,5.9,4.69,63.9,24.7,47.3,28.0,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Bandarban,Chittagong,bandarban,92.36296833094099,21.80857760097736,5.4,2.2,27.7,37.9,31.5,30.5,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Barguna,Barisal,barguna,90.11910887529235,22.136409474720075,5.7,3.21,36.6,23.0,47.1,29.9,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Barisal,Barisal,barishal,90.34397652915065,22.817043539458272,5.8,3.06,36.8,27.6,44.1,28.2,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Bhola,Barisal,bhola,90.72936733878392,22.345657260822318,5.7,3.03,62.8,31.4,38.1,30.5,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Bogra,Rajshahi,bogura,89.37881223016451,24.82443748147821,6.1,1.66,21.4,22.4,41.3,36.3,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Brahamanbaria,Chittagong,brahmanbaria,91.08331165196678,23.953325858680614,5.4,1.81,26.0,34.5,36.5,28.9,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Chandpur,Chittagong,chandpur,90.76326760610706,23.277032831661813,5.6,4.52,40.5,29.9,37.2,32.9,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Chittagong,Chittagong,chattogram,91.83793485710089,22.441032709951134,5.4,1.9,25.4,29.3,38.3,32.4,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Chuadanga,Khulna,chuadanga,88.84823951990786,23.608624221729183,6.3,1.52,24.1,15.2,41.5,43.3,clay,0-5,SoilGrids value at GADM district polygon centroid
+Comilla,Chittagong,cumilla,91.03393306618608,23.436888344907416,5.4,1.56,20.5,29.2,38.1,32.7,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Cox'SBazar,Chittagong,coxbazar,92.06926733277692,21.477804824127617,5.4,1.83,20.2,37.8,33.4,28.8,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Dhaka,Dhaka,dhaka,90.25078307971535,23.78693543074969,5.6,1.35,22.5,38.0,32.1,30.0,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Dinajpur,Rangpur,dinajpur,88.78693263491581,25.630235773322482,6.4,1.69,20.7,26.3,42.7,31.0,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Faridpur,Dhaka,faridpur,89.8389104692463,23.478994144960442,5.7,2.13,21.4,24.0,48.7,27.3,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Feni,Chittagong,feni,91.41209410224967,22.9946765571336,5.6,2.12,27.3,26.5,34.7,38.9,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Gaibandha,Rangpur,gaibandha,89.50585752274733,25.298712531119822,6.1,1.62,16.6,28.0,40.3,31.7,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Gazipur,Dhaka,gazipur,90.44493592768778,24.09845136830948,5.6,1.35,17.2,33.9,35.8,30.2,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Gopalganj,Dhaka,gopalganj,89.89951790643701,23.105537270769,5.5,4.04,45.6,24.6,47.6,27.7,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Habiganj,Sylhet,habiganj,91.43023618593725,24.36834552957026,5.6,2.53,21.1,37.9,33.6,28.4,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Jamalpur,Mymensingh,jamalpur,89.84629473507756,24.973077444128027,6.1,1.68,16.6,28.9,43.5,27.6,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Jessore,Khulna,jashore,89.175343510254,23.089825306666103,6.1,2.23,34.8,15.9,56.1,27.9,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Jhalokati,Barisal,jhalakathi,90.18387617231113,22.574767355040194,5.5,3.74,41.4,24.6,49.6,25.8,loam,0-5,SoilGrids value at GADM district polygon centroid
+Jhenaidah,Khulna,jhenaidah,89.08784742505073,23.489354421266267,6.3,1.69,22.0,13.7,46.7,39.6,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Joypurhat,Rajshahi,joypurhat,89.08295351699464,25.092691807288123,6.4,1.51,17.6,21.7,43.3,35.1,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Khagrachhari,Chittagong,khagrachhari,91.95324273745123,23.161308619132075,5.4,1.77,21.1,31.1,39.9,29.0,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Khulna,Khulna,khulna,89.44685433914199,22.4654271508092,5.7,2.95,42.5,16.3,47.2,36.5,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Kishoreganj,Dhaka,kishoreganj,90.94238405065788,24.376213962368794,5.7,2.21,27.9,33.3,39.4,27.3,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Kurigram,Rangpur,kurigram,89.69497984072294,25.789365028453364,5.6,2.39,20.5,37.0,32.1,30.9,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Kushtia,Khulna,kushtia,89.02230304120002,23.922817816852216,6.2,1.41,19.9,17.7,39.8,42.5,clay,0-5,SoilGrids value at GADM district polygon centroid
+Lakshmipur,Chittagong,lakshmipur,90.85825758102268,22.886713780812144,5.6,3.79,37.7,33.3,34.9,31.8,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Lalmonirhat,Rangpur,lalmonirhat,89.23847460548352,26.05925924540218,5.8,2.52,21.2,42.3,30.5,27.1,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Madaripur,Dhaka,madaripur,90.1651077314984,23.218239925461674,5.6,1.89,23.1,28.4,44.6,27.1,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Magura,Khulna,magura,89.43367938483475,23.443154512030993,6.1,2.3,27.8,17.7,56.9,25.5,silt loam,0-5,SoilGrids value at GADM district polygon centroid
+Manikganj,Dhaka,manikganj,89.9496375658141,23.843962819057175,5.7,1.74,20.5,24.3,42.2,33.6,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Maulvibazar,Sylhet,maulvibazar,91.91517201334187,24.48071919917569,5.3,2.31,22.6,42.5,30.4,27.1,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Meherpur,Khulna,meherpur,88.70768105317234,23.794027037231075,6.7,1.47,20.4,16.2,43.5,40.3,clay,0-5,SoilGrids value at GADM district polygon centroid
+Munshiganj,Dhaka,munshiganj,90.41720123700037,23.525766633776318,5.6,1.76,21.2,26.5,41.4,32.1,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Mymensingh,Mymensingh,mymensingh,90.42855132931402,24.69871892236698,5.8,1.75,22.2,32.2,43.2,24.6,loam,0-5,SoilGrids value at GADM district polygon centroid
+Naogaon,Rajshahi,naogaon,88.75203906971302,24.89932099408566,6.9,1.5,17.5,19.5,36.7,43.8,clay,0-5,SoilGrids value at GADM district polygon centroid
+Narail,Khulna,narail,89.58011065741677,23.130084225014674,6.0,2.78,34.8,21.0,52.1,26.9,silt loam,0-5,SoilGrids value at GADM district polygon centroid
+Narayanganj,Dhaka,narayanganj,90.57800457418764,23.72326175641188,5.4,1.66,24.4,37.8,34.2,28.0,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Narsingdi,Dhaka,narsingdi,90.77324991263579,24.00238866474235,5.5,1.46,19.3,37.7,37.9,24.3,loam,0-5,SoilGrids value at GADM district polygon centroid
+Natore,Rajshahi,natore,89.0868275204556,24.380312207351274,6.3,1.42,21.6,20.0,38.4,41.6,clay,0-5,SoilGrids value at GADM district polygon centroid
+Nawabganj,Rajshahi,chapainawabganj,88.26474943150222,24.715522678684565,6.7,1.24,19.5,20.3,44.3,35.3,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Netrakona,Mymensingh,netrokona,90.84471133230974,24.870186803245605,5.8,1.71,19.4,37.7,34.6,27.7,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Nilphamari,Rangpur,nilphamari,88.92963048576955,26.024132890171128,5.9,2.4,19.2,33.4,38.6,28.0,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Noakhali,Chittagong,noakhali,91.12091110801354,22.704943088281638,5.6,2.73,20.8,28.1,41.4,30.5,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Pabna,Rajshahi,pabna,89.38539145378317,24.053150596966763,6.1,1.52,22.6,17.5,42.3,40.2,clay,0-5,SoilGrids value at GADM district polygon centroid
+Panchagarh,Rangpur,panchagarh,88.57589268564323,26.284608814157643,5.7,1.73,22.0,35.4,38.4,26.2,loam,0-5,SoilGrids value at GADM district polygon centroid
+Patuakhali,Barisal,patuakhali,90.398426014478,22.19015344746288,5.7,2.77,37.4,24.4,44.2,31.4,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Pirojpur,Barisal,pirojpur,89.99589152046606,22.54025203408552,5.7,4.2,47.4,23.3,45.7,31.0,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Rajbari,Dhaka,rajbari,89.56146550383772,23.727671372388066,6.0,1.96,21.7,20.5,49.9,29.6,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Rajshahi,Rajshahi,rajshahi,88.65162089656644,24.465881268770307,6.9,1.61,20.5,16.3,29.2,54.5,clay,0-5,SoilGrids value at GADM district polygon centroid
+Rangamati,Chittagong,rangamati,92.27933901664625,22.8295750497009,5.5,1.72,22.7,35.2,37.0,27.8,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Rangpur,Rangpur,rangpur,89.23684578320186,25.64970667197724,5.9,1.64,17.4,29.5,37.9,32.7,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Satkhira,Khulna,satkhira,89.13690501212844,22.376284744616186,6.0,2.46,21.6,9.5,51.8,38.7,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Shariatpur,Dhaka,shariatpur,90.4142262528209,23.246175470971192,5.6,4.6,35.3,28.5,42.1,29.5,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Sherpur,Mymensingh,sherpur,90.07446105032945,25.08224018424846,5.9,1.5,20.2,30.7,37.2,32.1,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Sirajganj,Rajshahi,sirajganj,89.59964454503584,24.391612031421666,6.2,1.87,22.0,21.4,41.1,37.5,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Sunamganj,Sylhet,sunamganj,91.3458238441223,24.938097958032436,5.7,2.46,29.4,33.9,36.8,29.3,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Sylhet,Sylhet,sylhet,91.98671495099633,24.919159343788387,5.5,1.89,21.4,52.6,23.2,24.2,loam,0-5,SoilGrids value at GADM district polygon centroid
+Tangail,Dhaka,tangail,89.99863910993257,24.35631603834949,6.1,3.66,34.9,31.9,39.4,28.7,clay loam,0-5,SoilGrids value at GADM district polygon centroid
+Thakurgaon,Rangpur,thakurgaon,88.34648442464605,25.99053967726264,6.0,1.86,18.0,27.6,43.1,29.3,clay loam,0-5,SoilGrids value at GADM district polygon centroid

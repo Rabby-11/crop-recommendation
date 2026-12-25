@@ -1,0 +1,17 @@
+status,feature,perturbation,mean_prediction_change_t_ha,mean_absolute_change_t_ha
+diagnostic_observed_weather_hindcast,avg_temp_c,-1 degree C,-0.008402435270718298,0.027031638979957043
+diagnostic_observed_weather_hindcast,avg_temp_c,+1 degree C,0.004200750295351096,0.02356195090090127
+diagnostic_observed_weather_hindcast,max_temp_c,-1 degree C,0.0006760129484204936,0.012347238463137986
+diagnostic_observed_weather_hindcast,max_temp_c,+1 degree C,0.0030186824209061454,0.008479250960657107
+diagnostic_observed_weather_hindcast,min_temp_c,-1 degree C,-0.0024741030627357732,0.016736851462177682
+diagnostic_observed_weather_hindcast,min_temp_c,+1 degree C,0.005266899371129032,0.01930179972332968
+diagnostic_observed_weather_hindcast,avg_humidity_pct,-10%,0.0070600711773636474,0.03016938907838467
+diagnostic_observed_weather_hindcast,avg_humidity_pct,+10%,-0.007605488312818512,0.01690074315083313
+diagnostic_observed_weather_hindcast,seasonal_rainfall_mm,-10%,0.0017129042994875518,0.009065430091534245
+diagnostic_observed_weather_hindcast,seasonal_rainfall_mm,+10%,-0.002336455062034735,0.0065863376570032255
+diagnostic_observed_weather_hindcast,solar_kwh_m2_day,-10%,0.008571263092966812,0.01898718924198534
+diagnostic_observed_weather_hindcast,solar_kwh_m2_day,+10%,-0.013287136708465203,0.033493665885252676
+diagnostic_observed_weather_hindcast,wind_speed_m_s,-10%,0.0011120252542277363,0.019898547274609442
+diagnostic_observed_weather_hindcast,wind_speed_m_s,+10%,0.0014843178653037858,0.012400466913416723
+diagnostic_observed_weather_hindcast,rain_free_days,-10%,-0.0029985305177570873,0.020297829904028574
+diagnostic_observed_weather_hindcast,rain_free_days,+10%,0.011030882174096587,0.03221958170375808

@@ -1,0 +1,28 @@
+{
+  "generated_utc": "2026-10-08T08:33:28+00:00",
+  "source": "NASA POWER daily point API; MERRA-2 meteorology",
+  "coordinate_source": "data/raw/district_coordinates.csv",
+  "start_date": "20130101",
+  "end_date": "20251231",
+  "parameters": [
+    "T2M",
+    "T2M_MIN",
+    "T2M_MAX",
+    "RH2M",
+    "PRECTOTCORR",
+    "ALLSKY_SFC_SW_DWN",
+    "WS2M"
+  ],
+  "districts_expected": 64,
+  "districts_observed": 64,
+  "days_per_district_expected": 4748,
+  "minimum_days_per_district": 4748,
+  "maximum_days_per_district": 4748,
+  "rows_expected": 303872,
+  "rows_observed": 303872,
+  "duplicate_district_dates": 0,
+  "missing_sentinel_values": 0,
+  "missing_null_values": 0,
+  "temperature_order_violations": 0,
+  "complete": true
+}

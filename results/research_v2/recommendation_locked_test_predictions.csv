@@ -1,0 +1,79 @@
+district,district_key,crop,season,recommendation_label,predicted_label,predicted_probability
+Bagerhat,bagerhat,aman_rice,Kharif 2,1,2,0.34910599216970667
+Bagerhat,bagerhat,boro_rice,Rabi,2,1,0.5480587867480852
+Bagerhat,bagerhat,maize,Kharif 1,4,4,0.3770004196108027
+Bagerhat,bagerhat,maize,Rabi,4,4,0.37531564022228864
+Bagerhat,bagerhat,potato,Rabi,4,4,0.29490813898959334
+Bagerhat,bagerhat,wheat,Rabi,4,4,0.3401273174431532
+Bogra,bogura,aman_rice,Kharif 2,1,1,0.33007067429490494
+Bogra,bogura,boro_rice,Rabi,1,1,0.5286461345800634
+Bogra,bogura,maize,Kharif 1,4,1,0.34651848388184253
+Bogra,bogura,maize,Rabi,4,1,0.3946973218641414
+Bogra,bogura,potato,Rabi,2,2,0.5508936016701361
+Bogra,bogura,wheat,Rabi,4,1,0.5230810881632275
+Chittagong,chattogram,aman_rice,Kharif 2,4,4,0.8402845918418113
+Chittagong,chattogram,boro_rice,Rabi,4,4,0.6492227365848844
+Chittagong,chattogram,maize,Kharif 1,4,4,0.9423419790547929
+Chittagong,chattogram,maize,Rabi,4,4,0.8997908358268935
+Chittagong,chattogram,potato,Rabi,4,4,0.8483007950444679
+Chittagong,chattogram,wheat,Rabi,4,4,0.8797093256875306
+Comilla,cumilla,aman_rice,Kharif 2,4,4,0.7417021369221053
+Comilla,cumilla,boro_rice,Rabi,1,4,0.5117723878201678
+Comilla,cumilla,maize,Kharif 1,4,4,0.9061783951506092
+Comilla,cumilla,maize,Rabi,4,4,0.8554286586131608
+Comilla,cumilla,potato,Rabi,2,4,0.8374005307707907
+Comilla,cumilla,wheat,Rabi,1,4,0.8706723155062737
+Feni,feni,aman_rice,Kharif 2,1,4,0.6570514797380613
+Feni,feni,boro_rice,Rabi,1,4,0.5554287920830001
+Feni,feni,maize,Kharif 1,1,4,0.8074898123882399
+Feni,feni,maize,Rabi,1,4,0.7501066925161749
+Feni,feni,potato,Rabi,2,4,0.6709261424398709
+Feni,feni,wheat,Rabi,1,4,0.7139920914881666
+Joypurhat,joypurhat,aman_rice,Kharif 2,1,1,0.5127762882160105
+Joypurhat,joypurhat,boro_rice,Rabi,2,1,0.5161534991651365
+Joypurhat,joypurhat,maize,Kharif 1,3,1,0.5098262442372614
+Joypurhat,joypurhat,maize,Rabi,3,1,0.5503675073221526
+Joypurhat,joypurhat,potato,Rabi,1,2,0.5720569998245919
+Joypurhat,joypurhat,wheat,Rabi,3,1,0.637102273296135
+Moulvi Bazar,maulvibazar,aman_rice,Kharif 2,3,4,0.6697411822668805
+Moulvi Bazar,maulvibazar,boro_rice,Rabi,4,4,0.5110634265115321
+Moulvi Bazar,maulvibazar,maize,Kharif 1,4,4,0.6920643353589343
+Moulvi Bazar,maulvibazar,maize,Rabi,4,4,0.7259800090105548
+Moulvi Bazar,maulvibazar,potato,Rabi,4,4,0.6952691093796047
+Moulvi Bazar,maulvibazar,wheat,Rabi,4,4,0.7217843674163684
+Naogaon,naogaon,aman_rice,Kharif 2,1,1,0.5796953993208429
+Naogaon,naogaon,boro_rice,Rabi,4,1,0.4424708182976182
+Naogaon,naogaon,maize,Kharif 1,1,1,0.5104558042920069
+Naogaon,naogaon,maize,Rabi,1,1,0.5226499255370902
+Naogaon,naogaon,potato,Rabi,2,2,0.49606008252946077
+Naogaon,naogaon,wheat,Rabi,2,1,0.4220175677430882
+Nator,natore,aman_rice,Kharif 2,2,1,0.4511050296574289
+Nator,natore,boro_rice,Rabi,1,1,0.6227681514757556
+Nator,natore,maize,Kharif 1,4,1,0.4349760798709959
+Nator,natore,maize,Rabi,4,1,0.4520555005551285
+Nator,natore,potato,Rabi,4,2,0.5709599418838467
+Nator,natore,wheat,Rabi,4,1,0.5694884290369375
+Rajbari,rajbari,aman_rice,Kharif 2,2,1,0.3121401932026928
+Rajbari,rajbari,boro_rice,Rabi,1,1,0.7198640485323733
+Rajbari,rajbari,maize,Kharif 1,2,3,0.35554160423340936
+Rajbari,rajbari,maize,Rabi,2,3,0.3326452483580733
+Rajbari,rajbari,potato,Rabi,1,1,0.33540071948816874
+Rajbari,rajbari,wheat,Rabi,1,1,0.40258638813262887
+Satkhira,satkhira,aman_rice,Kharif 2,4,1,0.4671240825865734
+Satkhira,satkhira,boro_rice,Rabi,4,1,0.5019978963410648
+Satkhira,satkhira,maize,Kharif 1,4,1,0.38170782360183136
+Satkhira,satkhira,maize,Rabi,4,1,0.4092271270236631
+Satkhira,satkhira,potato,Rabi,4,1,0.4168050941401311
+Satkhira,satkhira,wheat,Rabi,4,1,0.3829487567837436
+Sherpur,sherpur,aman_rice,Kharif 2,1,2,0.3327838417047735
+Sherpur,sherpur,boro_rice,Rabi,4,1,0.6025600710678786
+Sherpur,sherpur,maize,Kharif 1,1,2,0.3249336670352734
+Sherpur,sherpur,maize,Rabi,1,4,0.33380138852307933
+Sherpur,sherpur,potato,Rabi,1,2,0.5033612523274145
+Sherpur,sherpur,wheat,Rabi,1,1,0.48441622129285183
+Sylhet,sylhet,aman_rice,Kharif 2,4,4,0.6767347299291772
+Sylhet,sylhet,boro_rice,Rabi,1,4,0.48718858011163757
+Sylhet,sylhet,maize,Kharif 1,4,4,0.6847403900094506
+Sylhet,sylhet,maize,Rabi,4,4,0.6475793698743292
+Sylhet,sylhet,potato,Rabi,4,4,0.6236829165597043
+Sylhet,sylhet,wheat,Rabi,4,4,0.6549594745644437

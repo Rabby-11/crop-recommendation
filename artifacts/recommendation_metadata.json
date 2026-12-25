@@ -1,0 +1,49 @@
+{
+  "task": "district_crop_suitability_classification",
+  "target": "area-weighted dominant BARC class (1-4)",
+  "best_model": "Random forest",
+  "selection": "5-fold StratifiedGroupKFold on training districts; macro F1",
+  "locked_test": "20% unseen districts selected once with GroupShuffleSplit(seed=42)",
+  "train_rows": 306,
+  "test_rows": 78,
+  "train_districts": 51,
+  "test_districts": 13,
+  "features": [
+    "crop",
+    "division",
+    "season",
+    "soil_texture",
+    "longitude",
+    "latitude",
+    "soil_ph_h2o",
+    "soil_nitrogen_g_kg",
+    "soil_organic_carbon_g_kg",
+    "sand_pct",
+    "silt_pct",
+    "clay_pct",
+    "avg_temp_c",
+    "max_temp_c",
+    "min_temp_c",
+    "avg_humidity_pct",
+    "seasonal_rainfall_mm",
+    "solar_kwh_m2_day",
+    "wind_speed_m_s",
+    "rain_free_days"
+  ],
+  "locked_test_metrics": {
+    "accuracy": 0.46153846153846156,
+    "balanced_accuracy": 0.3067703349282297,
+    "macro_f1": 0.3049934117296074,
+    "weighted_f1": 0.45825325094648617,
+    "log_loss": 1.1239081645167177,
+    "expected_calibration_error_10bin": 0.12016647603018824
+  },
+  "limitations": [
+    "District-centroid predictors cannot represent within-district upazila variation.",
+    "Predicted probabilities are not independently calibrated.",
+    "The target is a district aggregation of BARC upazila zoning, not farm suitability."
+  ],
+  "deployment_artifact": "recommendation_deployment_model.joblib",
+  "deployment_training_rows": 384,
+  "deployment_note": "Refitted on all records only after locked-test evaluation; locked metrics belong to the evaluation artifact."
+}

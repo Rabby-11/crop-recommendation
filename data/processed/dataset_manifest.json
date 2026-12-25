@@ -1,0 +1,139 @@
+{
+  "generated_utc": "2026-10-08T09:13:04.695025+00:00",
+  "pipeline": "research_v2",
+  "raw_inputs": [
+    {
+      "file": "crop_recommendation_model_ready.csv",
+      "sha256": "8c85ddfb3b2c0561c0f87849594b9f9744125d3a7ddd03e7574c945790b470fc",
+      "bytes": 1397099
+    },
+    {
+      "file": "yield_forecasting_model_ready.csv",
+      "sha256": "464623ac847abd99f7998a8e5288df9aad487c524e890962d3c8151d01591edb",
+      "bytes": 943837
+    },
+    {
+      "file": "district_soilgrids_0_5cm.csv",
+      "sha256": "28cf1c667c20a5ed98c960ccca298d9dda1ab012701593e69da91d40399e817e",
+      "bytes": 10116
+    },
+    {
+      "file": "district_coordinates.csv",
+      "sha256": "5a04fba9bf297cbb5b103ab39fb7ea5acc2cdeb46314b76e2ff85004be81e479",
+      "bytes": 4103
+    },
+    {
+      "file": "bangladesh_crop_research_real_data.xlsx",
+      "sha256": "3b3ccace2df5847519d9489eaa353be13af2ef73e4256f702a8c36bca3278127",
+      "bytes": 1017236
+    },
+    {
+      "file": "bbs_extracted/bbs_district_crop_extracted.csv",
+      "sha256": "b90288f426772615d6e817ab6928843f50df9310bbb3e9857b4a5c44b55e0ded",
+      "bytes": 1519793
+    },
+    {
+      "file": "bbs_extracted/bbs_source_files.csv",
+      "sha256": "f0379db22f4a9e20db694879733ad0abafbe1e50771833f3666c88ea71380574",
+      "bytes": 2117
+    },
+    {
+      "file": "bbs_extracted/bbs_national_reconciliation.csv",
+      "sha256": "d2a6380d8816e24b8c37d6bd295b69f489f4736edb444cf7cbb82eec7f5efc7f",
+      "bytes": 6218
+    },
+    {
+      "file": "nasa_power/bangladesh_64_districts_nasa_power_daily_2013_2025.csv",
+      "sha256": "acdd4eb6e91f27353c0d5e253b25661102252f2888a3416f944d403c0a647fac",
+      "bytes": 37053022
+    },
+    {
+      "file": "nasa_power/nasa_power_request_manifest.csv",
+      "sha256": "f7d003e41a47c34ea2444367a99492137adf436799d65726d4a7a5f0cd5d0144",
+      "bytes": 37115
+    },
+    {
+      "file": "nasa_power/nasa_power_validation.json",
+      "sha256": "a392bdf45383d0fd391c44e05d409687534557a484a4d7a67e4fabe06a18a01c",
+      "bytes": 730
+    },
+    {
+      "file": "soilgrids_250m/bangladesh_64_districts_soilgrids_long.csv",
+      "sha256": "07cac62b74b75a9e24025369530a84f3f6089e96682cd75896e9de7a17f8f55a",
+      "bytes": 317014
+    },
+    {
+      "file": "soilgrids_250m/bangladesh_64_districts_soilgrids_0_30cm.csv",
+      "sha256": "b20434a1603f6cd44473e13b34c32aeb3b6922d6c14ed695fbedcf0bacccffb7",
+      "bytes": 76925
+    },
+    {
+      "file": "soilgrids_250m/soilgrids_request_manifest.csv",
+      "sha256": "a4736bd9d8a0f1123e54f22e8d17277009823dd76c8d4adf4767cd8eeab6e2b9",
+      "bytes": 44083
+    },
+    {
+      "file": "soilgrids_250m/soilgrids_validation.json",
+      "sha256": "356f9fd0b41a91684cb9fe20e24674515cf33bec5235d1cd9df0219f656bba63",
+      "bytes": 1183
+    },
+    {
+      "file": "barc/barc_source_manifest.csv",
+      "sha256": "4c74f00440c9c1a7c5c98d3ea28ab4471c22c84653e4eba8c7ff81efa0994841",
+      "bytes": 2393
+    },
+    {
+      "file": "barc/barc_validation.json",
+      "sha256": "e960a898f116252a56422cd650d726539ef5896eb36f8327841fead243ef4c62",
+      "bytes": 2433
+    }
+  ],
+  "outputs": {
+    "recommendation_district_model.csv": {
+      "rows": 384,
+      "districts": 64,
+      "crops": [
+        "aman_rice",
+        "boro_rice",
+        "maize",
+        "potato",
+        "wheat"
+      ]
+    },
+    "yield_canonical.csv": {
+      "rows": 3840,
+      "usable_rows": 3718,
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "seasonal_weather_district_crop_year.csv": {
+      "rows": 6144,
+      "period": "2014-2025 harvest years"
+    }
+  },
+  "unverified_provenance": [
+    "The complete AgriClimateBD v2 source package and its data dictionary are not archived; it is therefore excluded from the canonical models.",
+    "5 BBS crop-year tables remain outside the 0.5% national-control reconciliation tolerance and require independent transcription review."
+  ],
+  "verified_provenance": [
+    "Supplied BBS yearbook PDFs are registered by SHA-256 in bbs_source_files.csv.",
+    "BBS district rows retain source document, table, PDF page, original unit, and extraction status.",
+    "National-control reconciliation is recorded for every extracted crop-year table.",
+    "NASA POWER daily responses for 64 district centroids are archived with seven parameters, request URLs, SHA-256 hashes and validation results for 2013-2025.",
+    "Seasonal weather is deterministically aggregated with national windows digitized from the supplied BARC/AFACI crop calendars.",
+    "SoilGrids 2.0 WCS GeoTIFF coverages, exact request URLs, hashes, native-unit conversions, three depths and Q05/Q50/mean/Q95 values are archived.",
+    "BARC zoning spreadsheets, suitability maps and national crop calendars for the five crops are archived with SHA-256 hashes and validation results."
+  ]
+}

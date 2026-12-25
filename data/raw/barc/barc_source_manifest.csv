@@ -1,0 +1,16 @@
+crop,file_role,file,bytes,sha256,image_width_px,image_height_px
+Aman,crop_suitability_map,data/raw/barc/crop_zoning/aman-fin.jpg,535989,b000361a3aff97aa453655977e95086a8b54c4fba7ce50a83b0139e11557ccc1,1118.0,1611.0
+Aman,crop_zoning_data,data/raw/barc/crop_zoning/Aman-zone.xls,101376,116bed08f77bad3bb747745375f96d60f797a1a211d58f19fa01ddef395d4f77,,
+Aman,national_crop_calendar,data/raw/barc/crop_calendars/images_crop_calender_Aman1.jpg,934679,fac9215008e7244e153bdc65373b83ccbab96c2657811f56233bfdf3dd039549,1587.0,2048.0
+Boro,crop_suitability_map,data/raw/barc/crop_zoning/boro-fin.jpg,515697,14efc498dde8321c07a169861599108580350cd4d3b277f4a0fcba5325866887,1118.0,1611.0
+Boro,crop_zoning_data,data/raw/barc/crop_zoning/Boro-zone.xls,105984,791eb0cd34409d43dfd236027bf8edd78ad0cf1f9099b67101a334e2db45f9bd,,
+Boro,national_crop_calendar,data/raw/barc/crop_calendars/images_crop_calender_Boro1.jpg,936411,f2f9a1c20e6f80b7a3db0c34c0352a66ec469f75c5764fe345f175be6e1579f8,1587.0,2048.0
+Maize,crop_suitability_map,data/raw/barc/crop_zoning/maize-fin.jpg,548858,14dc8e5ac796720b9f9138512f55e9dece52d6d3213afd7f712b82b0d7a302ee,1118.0,1611.0
+Maize,crop_zoning_data,data/raw/barc/crop_zoning/Maize-zone.xls,102912,c1cbe53944a8898259f4b2224560332540c14a2589b1be6c87c7ebd16ba1a6b9,,
+Maize,national_crop_calendar,data/raw/barc/crop_calendars/images_crop_calender_Maize1.jpg,936087,c303fae8cd2318aec32746beeaf2820d643cb87db088bde59192577c7dd8dae5,1582.0,2048.0
+Potato,crop_suitability_map,data/raw/barc/crop_zoning/potato-fin.jpg,538549,dab59eeb3fe55377fa65087fa7297c69f38b946ee4dbd642dc1c332239142b2b,1118.0,1611.0
+Potato,crop_zoning_data,data/raw/barc/crop_zoning/Potato-zone.xls,101376,15a97a4ac40cdb39dacc5013cf4fe60fc4fb5faa5904ac239e11049b6b595fef,,
+Potato,national_crop_calendar,data/raw/barc/crop_calendars/images_crop_calender_Potato1.jpg,899901,0226d7063644def996b02def5cf5b5538f1b410f6b465bd9b65447fae43f14fc,1583.0,2048.0
+Wheat,crop_suitability_map,data/raw/barc/crop_zoning/wheat-fin.jpg,532632,8ca1b9188e2c0a0b3343b3b7e6fce1b5ef2bfc385e229f0be496b87f8a8da14a,1118.0,1611.0
+Wheat,crop_zoning_data,data/raw/barc/crop_zoning/Wheat-zone.xls,101888,1153976a2908aced1f6e86804ad469e7ec8e361ba7f2e2b501243309412d98d8,,
+Wheat,national_crop_calendar,data/raw/barc/crop_calendars/images_crop_calender_Wheat1.jpg,759969,34d13fab99367473604dddb6fca27cc82410cb1cf8614878dd0e8cd9dff0b55a,1587.0,2048.0

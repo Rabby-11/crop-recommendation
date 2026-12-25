@@ -1,0 +1,98 @@
+{
+  "generated_utc": "2026-10-08T06:44:01+00:00",
+  "source": "Bangladesh Agricultural Research Council crop zoning and crop calendar downloads",
+  "official_download_page": "https://apps.barc.gov.bd/cropzoning/homes/downloads/1",
+  "crop_calendar_page": "https://apps.barc.gov.bd/cropcalendar/",
+  "crops": [
+    "Aman",
+    "Boro",
+    "Wheat",
+    "Maize",
+    "Potato"
+  ],
+  "files_observed": 15,
+  "common_district_upazila_keys": 466,
+  "crop_checks": {
+    "Aman": {
+      "rows": 466,
+      "districts": 64,
+      "duplicate_district_upazila_keys": 0,
+      "missing_values": 0,
+      "negative_area_values": 0,
+      "area_reconciliation_max_abs_ha": 7.275957614183426e-12,
+      "area_reconciliation_rows_over_0_01_ha": 0,
+      "total_area_ha": 9805360.0,
+      "zone_classes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Boro": {
+      "rows": 466,
+      "districts": 64,
+      "duplicate_district_upazila_keys": 0,
+      "missing_values": 0,
+      "negative_area_values": 0,
+      "area_reconciliation_max_abs_ha": 7.275957614183426e-12,
+      "area_reconciliation_rows_over_0_01_ha": 0,
+      "total_area_ha": 9805360.0,
+      "zone_classes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Wheat": {
+      "rows": 466,
+      "districts": 64,
+      "duplicate_district_upazila_keys": 0,
+      "missing_values": 0,
+      "negative_area_values": 0,
+      "area_reconciliation_max_abs_ha": 7.275957614183426e-12,
+      "area_reconciliation_rows_over_0_01_ha": 0,
+      "total_area_ha": 9805360.0,
+      "zone_classes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Maize": {
+      "rows": 466,
+      "districts": 64,
+      "duplicate_district_upazila_keys": 0,
+      "missing_values": 0,
+      "negative_area_values": 0,
+      "area_reconciliation_max_abs_ha": 7.275957614183426e-12,
+      "area_reconciliation_rows_over_0_01_ha": 0,
+      "total_area_ha": 9805360.0,
+      "zone_classes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Potato": {
+      "rows": 466,
+      "districts": 64,
+      "duplicate_district_upazila_keys": 0,
+      "missing_values": 0,
+      "negative_area_values": 0,
+      "area_reconciliation_max_abs_ha": 7.275957614183426e-12,
+      "area_reconciliation_rows_over_0_01_ha": 0,
+      "total_area_ha": 9805360.0,
+      "zone_classes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "complete": true
+}

@@ -1,0 +1,43 @@
+{
+  "generated_utc": "2026-10-08T06:32:03+00:00",
+  "source": "ISRIC SoilGrids 2.0 official WCS 2.0.1",
+  "license": "CC-BY 4.0",
+  "spatial_resolution": "250 m",
+  "coordinate_source": "data/raw/district_coordinates.csv",
+  "sampling_method": "Grid cell containing each GADM district polygon centroid",
+  "no_data_fallback": "Nearest valid SoilGrids cell when a centroid falls on the water/no-data mask",
+  "properties": [
+    "phh2o",
+    "nitrogen",
+    "soc",
+    "sand",
+    "silt",
+    "clay"
+  ],
+  "depths": [
+    "0-5cm",
+    "5-15cm",
+    "15-30cm"
+  ],
+  "prediction_statistics": [
+    "mean",
+    "Q0.5",
+    "Q0.05",
+    "Q0.95"
+  ],
+  "districts_expected": 64,
+  "districts_observed": 64,
+  "coverages_expected": 72,
+  "coverages_observed": 72,
+  "long_rows_expected": 1152,
+  "long_rows_observed": 1152,
+  "duplicate_long_keys": 0,
+  "missing_prediction_values": 0,
+  "invalid_interval_order": 0,
+  "districts_using_nearest_valid_cell": 3,
+  "maximum_sampling_distance_km": 0.307739398264011,
+  "texture_fraction_sum_min_pct": 99.91666666666667,
+  "texture_fraction_sum_max_pct": 100.06666666666666,
+  "texture_fraction_sum_outside_99_101_pct": 0,
+  "complete": true
+}

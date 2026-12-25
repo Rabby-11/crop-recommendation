@@ -1,0 +1,24 @@
+variable,module,definition,unit,geographic_temporal_level,claimed_source,availability_at_prediction,verification_note
+district,Both,District name,text,District,BBS/BARC; harmonized,Observed identifier,Verified in prepared tables
+crop,Both,Crop identifier,category,Crop,BBS/BARC,Observed identifier,Five proposal crops only
+period,Yield,Agricultural reporting period,YYYY-YY,District-year,BBS/AgriClimateBD,Observed,Continuous 2014-15 through 2024-25 panel
+harvest_year,Yield,End year of reporting period,year,District-year,Derived from period,Derived,Used for chronological splitting
+area_ha,Yield,Harvested/cultivated area,hectare,District-crop-year,BBS yearbooks/AgriClimateBD,Observed after season,Excluded from yield model; scenario aggregation only
+production_tonnes,Yield,Total production,metric tonne,District-crop-year,BBS yearbooks/AgriClimateBD,Observed after season,Never used as predictor
+yield_t_ha,Yield,Canonical yield target,tonne/hectare,District-crop-year,Production divided by area,Derived target,Recomputed for all usable rows
+previous_yield_t_ha,Yield,Prior available yield,tonne/hectare,District-crop-year,Derived from earlier target,Known if prior harvest exists,Gap recorded separately
+recommendation_label,Recommendation,Dominant BARC suitability class,class 1-4,District-crop-season,BARC upazila zoning; area-weighted aggregation,Static suitability target,"1 best, 4 least suitable"
+soil_ph_h2o,Both,Depth-weighted Soil pH in water,pH,"District centroid cell, 0-30 cm",SoilGrids 2.0 WCS,Static model estimate,Mean converted from pH x10; Q05/Q50/Q95 retained in raw table
+soil_nitrogen_g_kg,Both,Depth-weighted total soil nitrogen,g/kg,"District centroid cell, 0-30 cm",SoilGrids 2.0 WCS,Static model estimate,Mean converted from cg/kg; 90% prediction interval retained
+soil_organic_carbon_g_kg,Both,Depth-weighted soil organic carbon,g/kg,"District centroid cell, 0-30 cm",SoilGrids 2.0 WCS,Static model estimate,Mean converted from dg/kg; 90% prediction interval retained
+sand_pct,Both,Depth-weighted sand fraction,%,"District centroid cell, 0-30 cm",SoilGrids 2.0 WCS,Static model estimate,Converted from g/kg; fractions sum near 100
+silt_pct,Both,Depth-weighted silt fraction,%,"District centroid cell, 0-30 cm",SoilGrids 2.0 WCS,Static model estimate,Converted from g/kg; fractions sum near 100
+clay_pct,Both,Depth-weighted clay fraction,%,"District centroid cell, 0-30 cm",SoilGrids 2.0 WCS,Static model estimate,Converted from g/kg; fractions sum near 100
+avg_temp_c,Conditional,Growing-window mean temperature,degree C,District-crop-season-year,NASA POWER daily API; BARC/AFACI calendar,Observed or scenario input,Not known for a strict future forecast
+max_temp_c,Conditional,Growing-window maximum daily temperature,degree C,District-crop-season-year,NASA POWER daily API; BARC/AFACI calendar,Observed or scenario input,Not known for a strict future forecast
+min_temp_c,Conditional,Growing-window minimum daily temperature,degree C,District-crop-season-year,NASA POWER daily API; BARC/AFACI calendar,Observed or scenario input,Not known for a strict future forecast
+avg_humidity_pct,Conditional,Growing-window mean relative humidity,%,District-crop-season-year,NASA POWER daily API; BARC/AFACI calendar,Observed or scenario input,Not known for a strict future forecast
+seasonal_rainfall_mm,Conditional,Growing-window precipitation total,mm,District-crop-season-year,NASA POWER daily API; BARC/AFACI calendar,Observed or scenario input,Combined maize spans both supplied national windows
+solar_kwh_m2_day,Conditional,Growing-window mean surface solar radiation,kWh/m2/day,District-crop-season-year,NASA POWER ALLSKY_SFC_SW_DWN,Observed or scenario input,Exact request retained in manifest
+wind_speed_m_s,Conditional,Growing-window mean 2 m wind speed,m/s,District-crop-season-year,NASA POWER WS2M,Observed or scenario input,Exact request retained in manifest
+rain_free_days,Conditional,Days with precipitation below 1 mm,days,District-crop-season-year,Derived from NASA POWER PRECTOTCORR,Observed or scenario input,Threshold declared in code

@@ -1,0 +1,547 @@
+{
+  "started_utc": "2026-10-08T09:12:59.595783+00:00",
+  "completed_utc": "2026-10-08T09:21:57.442385+00:00",
+  "duration_seconds": 537.846602,
+  "random_seed": 42,
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0"
+  },
+  "bbs_extraction": {
+    "rows": 3840,
+    "source_files": 9
+  },
+  "data": {
+    "recommendation_rows": 384,
+    "yield_rows": 3840,
+    "yield_usable_rows": 3718,
+    "dictionary_rows": 23,
+    "manifest": {
+      "generated_utc": "2026-10-08T09:13:04.695025+00:00",
+      "pipeline": "research_v2",
+      "raw_inputs": [
+        {
+          "file": "crop_recommendation_model_ready.csv",
+          "sha256": "8c85ddfb3b2c0561c0f87849594b9f9744125d3a7ddd03e7574c945790b470fc",
+          "bytes": 1397099
+        },
+        {
+          "file": "yield_forecasting_model_ready.csv",
+          "sha256": "464623ac847abd99f7998a8e5288df9aad487c524e890962d3c8151d01591edb",
+          "bytes": 943837
+        },
+        {
+          "file": "district_soilgrids_0_5cm.csv",
+          "sha256": "28cf1c667c20a5ed98c960ccca298d9dda1ab012701593e69da91d40399e817e",
+          "bytes": 10116
+        },
+        {
+          "file": "district_coordinates.csv",
+          "sha256": "5a04fba9bf297cbb5b103ab39fb7ea5acc2cdeb46314b76e2ff85004be81e479",
+          "bytes": 4103
+        },
+        {
+          "file": "bangladesh_crop_research_real_data.xlsx",
+          "sha256": "3b3ccace2df5847519d9489eaa353be13af2ef73e4256f702a8c36bca3278127",
+          "bytes": 1017236
+        },
+        {
+          "file": "bbs_extracted/bbs_district_crop_extracted.csv",
+          "sha256": "b90288f426772615d6e817ab6928843f50df9310bbb3e9857b4a5c44b55e0ded",
+          "bytes": 1519793
+        },
+        {
+          "file": "bbs_extracted/bbs_source_files.csv",
+          "sha256": "f0379db22f4a9e20db694879733ad0abafbe1e50771833f3666c88ea71380574",
+          "bytes": 2117
+        },
+        {
+          "file": "bbs_extracted/bbs_national_reconciliation.csv",
+          "sha256": "d2a6380d8816e24b8c37d6bd295b69f489f4736edb444cf7cbb82eec7f5efc7f",
+          "bytes": 6218
+        },
+        {
+          "file": "nasa_power/bangladesh_64_districts_nasa_power_daily_2013_2025.csv",
+          "sha256": "acdd4eb6e91f27353c0d5e253b25661102252f2888a3416f944d403c0a647fac",
+          "bytes": 37053022
+        },
+        {
+          "file": "nasa_power/nasa_power_request_manifest.csv",
+          "sha256": "f7d003e41a47c34ea2444367a99492137adf436799d65726d4a7a5f0cd5d0144",
+          "bytes": 37115
+        },
+        {
+          "file": "nasa_power/nasa_power_validation.json",
+          "sha256": "a392bdf45383d0fd391c44e05d409687534557a484a4d7a67e4fabe06a18a01c",
+          "bytes": 730
+        },
+        {
+          "file": "soilgrids_250m/bangladesh_64_districts_soilgrids_long.csv",
+          "sha256": "07cac62b74b75a9e24025369530a84f3f6089e96682cd75896e9de7a17f8f55a",
+          "bytes": 317014
+        },
+        {
+          "file": "soilgrids_250m/bangladesh_64_districts_soilgrids_0_30cm.csv",
+          "sha256": "b20434a1603f6cd44473e13b34c32aeb3b6922d6c14ed695fbedcf0bacccffb7",
+          "bytes": 76925
+        },
+        {
+          "file": "soilgrids_250m/soilgrids_request_manifest.csv",
+          "sha256": "a4736bd9d8a0f1123e54f22e8d17277009823dd76c8d4adf4767cd8eeab6e2b9",
+          "bytes": 44083
+        },
+        {
+          "file": "soilgrids_250m/soilgrids_validation.json",
+          "sha256": "356f9fd0b41a91684cb9fe20e24674515cf33bec5235d1cd9df0219f656bba63",
+          "bytes": 1183
+        },
+        {
+          "file": "barc/barc_source_manifest.csv",
+          "sha256": "4c74f00440c9c1a7c5c98d3ea28ab4471c22c84653e4eba8c7ff81efa0994841",
+          "bytes": 2393
+        },
+        {
+          "file": "barc/barc_validation.json",
+          "sha256": "e960a898f116252a56422cd650d726539ef5896eb36f8327841fead243ef4c62",
+          "bytes": 2433
+        }
+      ],
+      "outputs": {
+        "recommendation_district_model.csv": {
+          "rows": 384,
+          "districts": 64,
+          "crops": [
+            "aman_rice",
+            "boro_rice",
+            "maize",
+            "potato",
+            "wheat"
+          ]
+        },
+        "yield_canonical.csv": {
+          "rows": 3840,
+          "usable_rows": 3718,
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        "seasonal_weather_district_crop_year.csv": {
+          "rows": 6144,
+          "period": "2014-2025 harvest years"
+        }
+      },
+      "unverified_provenance": [
+        "The complete AgriClimateBD v2 source package and its data dictionary are not archived; it is therefore excluded from the canonical models.",
+        "5 BBS crop-year tables remain outside the 0.5% national-control reconciliation tolerance and require independent transcription review."
+      ],
+      "verified_provenance": [
+        "Supplied BBS yearbook PDFs are registered by SHA-256 in bbs_source_files.csv.",
+        "BBS district rows retain source document, table, PDF page, original unit, and extraction status.",
+        "National-control reconciliation is recorded for every extracted crop-year table.",
+        "NASA POWER daily responses for 64 district centroids are archived with seven parameters, request URLs, SHA-256 hashes and validation results for 2013-2025.",
+        "Seasonal weather is deterministically aggregated with national windows digitized from the supplied BARC/AFACI crop calendars.",
+        "SoilGrids 2.0 WCS GeoTIFF coverages, exact request URLs, hashes, native-unit conversions, three depths and Q05/Q50/mean/Q95 values are archived.",
+        "BARC zoning spreadsheets, suitability maps and national crop calendars for the five crops are archived with SHA-256 hashes and validation results."
+      ]
+    }
+  },
+  "completeness": {
+    "rows": 3840,
+    "usable": 3718,
+    "unusable": 122,
+    "complete_cells": 39,
+    "missing_cells": 0
+  },
+  "recommendation": {
+    "task": "district_crop_suitability_classification",
+    "target": "area-weighted dominant BARC class (1-4)",
+    "best_model": "Random forest",
+    "selection": "5-fold StratifiedGroupKFold on training districts; macro F1",
+    "locked_test": "20% unseen districts selected once with GroupShuffleSplit(seed=42)",
+    "train_rows": 306,
+    "test_rows": 78,
+    "train_districts": 51,
+    "test_districts": 13,
+    "features": [
+      "crop",
+      "division",
+      "season",
+      "soil_texture",
+      "longitude",
+      "latitude",
+      "soil_ph_h2o",
+      "soil_nitrogen_g_kg",
+      "soil_organic_carbon_g_kg",
+      "sand_pct",
+      "silt_pct",
+      "clay_pct",
+      "avg_temp_c",
+      "max_temp_c",
+      "min_temp_c",
+      "avg_humidity_pct",
+      "seasonal_rainfall_mm",
+      "solar_kwh_m2_day",
+      "wind_speed_m_s",
+      "rain_free_days"
+    ],
+    "locked_test_metrics": {
+      "accuracy": 0.46153846153846156,
+      "balanced_accuracy": 0.3067703349282297,
+      "macro_f1": 0.3049934117296074,
+      "weighted_f1": 0.45825325094648617,
+      "log_loss": 1.1239081645167177,
+      "expected_calibration_error_10bin": 0.12016647603018824
+    },
+    "limitations": [
+      "District-centroid predictors cannot represent within-district upazila variation.",
+      "Predicted probabilities are not independently calibrated.",
+      "The target is a district aggregation of BARC upazila zoning, not farm suitability."
+    ],
+    "deployment_artifact": "recommendation_deployment_model.joblib",
+    "deployment_training_rows": 384,
+    "deployment_note": "Refitted on all records only after locked-test evaluation; locked metrics belong to the evaluation artifact."
+  },
+  "yield": {
+    "task": "one_step_ahead_district_crop_yield_forecasting",
+    "target": "canonical tonnes per hectare",
+    "final_test_year": 2024,
+    "external_test_year": 2025,
+    "feature_modes": {
+      "ex_ante": {
+        "best_model": "Extra trees",
+        "features": [
+          "crop",
+          "division",
+          "season",
+          "soil_texture",
+          "longitude",
+          "latitude",
+          "soil_ph_h2o",
+          "soil_nitrogen_g_kg",
+          "soil_organic_carbon_g_kg",
+          "sand_pct",
+          "silt_pct",
+          "clay_pct",
+          "harvest_year",
+          "previous_yield_t_ha",
+          "previous_yield_gap_years"
+        ],
+        "selection": "rolling-origin validation years; mean RMSE",
+        "conformal_interval": {
+          "nominal_coverage": 0.9,
+          "half_width_t_ha": 1.3293017017058766,
+          "calibration_residuals": 2472
+        },
+        "locked_test_metrics": {
+          "mae": 0.520802380056036,
+          "rmse": 1.1347823661088106,
+          "r2": 0.9723260713377643,
+          "mape": 0.08243761999554106,
+          "bias": -0.017799971595994515,
+          "interval_90": {
+            "coverage": 0.9140127388535032,
+            "mean_width_t_ha": 2.6576215393605307
+          },
+          "bootstrap_95": {
+            "mae": {
+              "lower_95": 0.43130013079090157,
+              "upper_95": 0.6258679367188104
+            },
+            "rmse": {
+              "lower_95": 0.8182753204592512,
+              "upper_95": 1.4454785960316012
+            },
+            "r2": {
+              "lower_95": 0.9530670704912378,
+              "upper_95": 0.9857453906845179
+            },
+            "mape": {
+              "lower_95": 0.05761321359242357,
+              "upper_95": 0.12249383717839345
+            },
+            "bias": {
+              "lower_95": -0.13141117689820295,
+              "upper_95": 0.10634633801099264
+            }
+          }
+        },
+        "external_metrics": {
+          "mae": 0.7099593396426434,
+          "rmse": 1.2337135959475982,
+          "r2": 0.9695077189469665,
+          "mape": 0.09711844649863294,
+          "bias": -0.4036342830559067,
+          "interval_90": {
+            "coverage": 0.8306709265175719,
+            "mean_width_t_ha": 2.657858404228462
+          },
+          "bootstrap_95": {
+            "mae": {
+              "lower_95": 0.6213923498127093,
+              "upper_95": 0.8111342995162414
+            },
+            "rmse": {
+              "lower_95": 1.0168995407958545,
+              "upper_95": 1.442482491328527
+            },
+            "r2": {
+              "lower_95": 0.9575663493234866,
+              "upper_95": 0.978963926335137
+            },
+            "mape": {
+              "lower_95": 0.0855684318527143,
+              "upper_95": 0.11022305380164531
+            },
+            "bias": {
+              "lower_95": -0.5258626951382291,
+              "upper_95": -0.26891431394461696
+            }
+          }
+        },
+        "deployment_artifact": "yield_ex_ante_deployment_model.joblib",
+        "deployment_training_years": [
+          2014,
+          2025
+        ]
+      },
+      "weather_only_hindcast": {
+        "best_model": "Random forest",
+        "features": [
+          "crop",
+          "season",
+          "harvest_year",
+          "avg_temp_c",
+          "max_temp_c",
+          "min_temp_c",
+          "avg_humidity_pct",
+          "seasonal_rainfall_mm",
+          "solar_kwh_m2_day",
+          "wind_speed_m_s",
+          "rain_free_days"
+        ],
+        "selection": "rolling-origin validation years; mean RMSE",
+        "conformal_interval": {
+          "nominal_coverage": 0.9,
+          "half_width_t_ha": 3.39354555769933,
+          "calibration_residuals": 2472
+        },
+        "locked_test_metrics": {
+          "mae": 1.2103295826339497,
+          "rmse": 2.1845394950145254,
+          "r2": 0.8974429637525237,
+          "mape": 0.1629107666550157,
+          "bias": -0.2276425716069588,
+          "interval_90": {
+            "coverage": 0.9140127388535032,
+            "mean_width_t_ha": 6.538564229099277
+          },
+          "bootstrap_95": {
+            "mae": {
+              "lower_95": 1.0828373570623107,
+              "upper_95": 1.3482311582795217
+            },
+            "rmse": {
+              "lower_95": 1.8842304744451217,
+              "upper_95": 2.47006494798013
+            },
+            "r2": {
+              "lower_95": 0.8668406520784894,
+              "upper_95": 0.9242380892982481
+            },
+            "mape": {
+              "lower_95": 0.13428368179614575,
+              "upper_95": 0.20529386603820848
+            },
+            "bias": {
+              "lower_95": -0.4507646907597382,
+              "upper_95": 0.03605056561742853
+            }
+          }
+        },
+        "external_metrics": {
+          "mae": 1.2516794293064994,
+          "rmse": 2.0923179328701353,
+          "r2": 0.9122965723181875,
+          "mape": 0.14338603949031425,
+          "bias": -0.5873219805846887,
+          "interval_90": {
+            "coverage": 0.8977635782747604,
+            "mean_width_t_ha": 6.562305579192361
+          },
+          "bootstrap_95": {
+            "mae": {
+              "lower_95": 1.1246373969388397,
+              "upper_95": 1.3833358932838176
+            },
+            "rmse": {
+              "lower_95": 1.803029707660638,
+              "upper_95": 2.376736884975249
+            },
+            "r2": {
+              "lower_95": 0.8863917100337569,
+              "upper_95": 0.9345610240786797
+            },
+            "mape": {
+              "lower_95": 0.1332244408847101,
+              "upper_95": 0.15398762125926835
+            },
+            "bias": {
+              "lower_95": -0.8265231538415428,
+              "upper_95": -0.3397172810094943
+            }
+          }
+        },
+        "deployment_artifact": "yield_weather_only_hindcast_deployment_model.joblib",
+        "deployment_training_years": [
+          2014,
+          2025
+        ]
+      },
+      "combined_hindcast": {
+        "best_model": "Extra trees",
+        "features": [
+          "crop",
+          "division",
+          "season",
+          "soil_texture",
+          "longitude",
+          "latitude",
+          "soil_ph_h2o",
+          "soil_nitrogen_g_kg",
+          "soil_organic_carbon_g_kg",
+          "sand_pct",
+          "silt_pct",
+          "clay_pct",
+          "harvest_year",
+          "previous_yield_t_ha",
+          "previous_yield_gap_years",
+          "avg_temp_c",
+          "max_temp_c",
+          "min_temp_c",
+          "avg_humidity_pct",
+          "seasonal_rainfall_mm",
+          "solar_kwh_m2_day",
+          "wind_speed_m_s",
+          "rain_free_days"
+        ],
+        "selection": "rolling-origin validation years; mean RMSE",
+        "conformal_interval": {
+          "nominal_coverage": 0.9,
+          "half_width_t_ha": 1.3476731923933851,
+          "calibration_residuals": 2472
+        },
+        "locked_test_metrics": {
+          "mae": 0.5202598757078989,
+          "rmse": 1.1325661795167143,
+          "r2": 0.9724340580378276,
+          "mape": 0.08387935138640311,
+          "bias": -0.04562517179665409,
+          "interval_90": {
+            "coverage": 0.910828025477707,
+            "mean_width_t_ha": 2.6943487428810937
+          },
+          "bootstrap_95": {
+            "mae": {
+              "lower_95": 0.4280186963350502,
+              "upper_95": 0.6229984641741614
+            },
+            "rmse": {
+              "lower_95": 0.8166128188938071,
+              "upper_95": 1.4352243121130281
+            },
+            "r2": {
+              "lower_95": 0.954133325048948,
+              "upper_95": 0.985848405454411
+            },
+            "mape": {
+              "lower_95": 0.05820082719166059,
+              "upper_95": 0.1265603184534989
+            },
+            "bias": {
+              "lower_95": -0.1604352035341588,
+              "upper_95": 0.07348353620797013
+            }
+          }
+        },
+        "external_metrics": {
+          "mae": 0.6843317417794028,
+          "rmse": 1.1920431770747977,
+          "r2": 0.9715327716531309,
+          "mape": 0.09390910556618658,
+          "bias": -0.4000541643526834,
+          "interval_90": {
+            "coverage": 0.8626198083067093,
+            "mean_width_t_ha": 2.69460142284075
+          },
+          "bootstrap_95": {
+            "mae": {
+              "lower_95": 0.5951131129975648,
+              "upper_95": 0.7833532300047775
+            },
+            "rmse": {
+              "lower_95": 0.9707124250361161,
+              "upper_95": 1.4017149604766588
+            },
+            "r2": {
+              "lower_95": 0.9597057155749008,
+              "upper_95": 0.9807771938543876
+            },
+            "mape": {
+              "lower_95": 0.08295548198074752,
+              "upper_95": 0.10615840237349004
+            },
+            "bias": {
+              "lower_95": -0.515797496209787,
+              "upper_95": -0.2717083153986551
+            }
+          }
+        },
+        "deployment_artifact": "yield_combined_hindcast_deployment_model.joblib",
+        "deployment_training_years": [
+          2014,
+          2025
+        ]
+      }
+    },
+    "locked_test_not_used_for_selection": true,
+    "limitations": [
+      "NASA POWER daily weather is aggregated with national BARC/AFACI crop-calendar windows; these windows are not district-specific phenology.",
+      "The strict ex-ante model excludes same-season weather because it is unknown at forecast issuance.",
+      "Weather-only and combined observed-weather models are diagnostic hindcasts for RQ3, not operational pre-season forecasts.",
+      "Conformal intervals rely on rolling-validation residual exchangeability, which may fail under source shift.",
+      "The 2024-25 period is retained as a final temporal confirmation set and is not used for model selection."
+    ]
+  },
+  "explainability": {
+    "shap_version": "0.52.0",
+    "recommendation": {
+      "status": "completed",
+      "method": "SHAP TreeExplainer on final pipeline estimator",
+      "explained_rows": 78,
+      "global_features": 20,
+      "local_top_features_per_row": 8
+    },
+    "yield_ex_ante": {
+      "status": "completed",
+      "method": "SHAP TreeExplainer on final pipeline estimator",
+      "explained_rows": 314,
+      "global_features": 17,
+      "local_top_features_per_row": 8
+    },
+    "interpretation_warning": "SHAP explains model behavior and associations; it does not establish causality."
+  }
+}

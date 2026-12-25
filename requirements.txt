@@ -1,0 +1,12 @@
+pandas>=2.2,<3
+numpy>=2.0,<3
+Pillow>=11,<13
+xlrd>=2.0,<3
+scikit-learn==1.8.0
+joblib>=1.4,<2
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+streamlit>=1.40,<2
+pytest>=8,<10
+xgboost>=2.1,<4
+shap>=0.47,<1

@@ -1,0 +1,311 @@
+{
+  "task": "one_step_ahead_district_crop_yield_forecasting",
+  "target": "canonical tonnes per hectare",
+  "final_test_year": 2024,
+  "external_test_year": 2025,
+  "feature_modes": {
+    "ex_ante": {
+      "best_model": "Extra trees",
+      "features": [
+        "crop",
+        "division",
+        "season",
+        "soil_texture",
+        "longitude",
+        "latitude",
+        "soil_ph_h2o",
+        "soil_nitrogen_g_kg",
+        "soil_organic_carbon_g_kg",
+        "sand_pct",
+        "silt_pct",
+        "clay_pct",
+        "harvest_year",
+        "previous_yield_t_ha",
+        "previous_yield_gap_years"
+      ],
+      "selection": "rolling-origin validation years; mean RMSE",
+      "conformal_interval": {
+        "nominal_coverage": 0.9,
+        "half_width_t_ha": 1.3293017017058766,
+        "calibration_residuals": 2472
+      },
+      "locked_test_metrics": {
+        "mae": 0.520802380056036,
+        "rmse": 1.1347823661088106,
+        "r2": 0.9723260713377643,
+        "mape": 0.08243761999554106,
+        "bias": -0.017799971595994515,
+        "interval_90": {
+          "coverage": 0.9140127388535032,
+          "mean_width_t_ha": 2.6576215393605307
+        },
+        "bootstrap_95": {
+          "mae": {
+            "lower_95": 0.43130013079090157,
+            "upper_95": 0.6258679367188104
+          },
+          "rmse": {
+            "lower_95": 0.8182753204592512,
+            "upper_95": 1.4454785960316012
+          },
+          "r2": {
+            "lower_95": 0.9530670704912378,
+            "upper_95": 0.9857453906845179
+          },
+          "mape": {
+            "lower_95": 0.05761321359242357,
+            "upper_95": 0.12249383717839345
+          },
+          "bias": {
+            "lower_95": -0.13141117689820295,
+            "upper_95": 0.10634633801099264
+          }
+        }
+      },
+      "external_metrics": {
+        "mae": 0.7099593396426434,
+        "rmse": 1.2337135959475982,
+        "r2": 0.9695077189469665,
+        "mape": 0.09711844649863294,
+        "bias": -0.4036342830559067,
+        "interval_90": {
+          "coverage": 0.8306709265175719,
+          "mean_width_t_ha": 2.657858404228462
+        },
+        "bootstrap_95": {
+          "mae": {
+            "lower_95": 0.6213923498127093,
+            "upper_95": 0.8111342995162414
+          },
+          "rmse": {
+            "lower_95": 1.0168995407958545,
+            "upper_95": 1.442482491328527
+          },
+          "r2": {
+            "lower_95": 0.9575663493234866,
+            "upper_95": 0.978963926335137
+          },
+          "mape": {
+            "lower_95": 0.0855684318527143,
+            "upper_95": 0.11022305380164531
+          },
+          "bias": {
+            "lower_95": -0.5258626951382291,
+            "upper_95": -0.26891431394461696
+          }
+        }
+      },
+      "deployment_artifact": "yield_ex_ante_deployment_model.joblib",
+      "deployment_training_years": [
+        2014,
+        2025
+      ]
+    },
+    "weather_only_hindcast": {
+      "best_model": "Random forest",
+      "features": [
+        "crop",
+        "season",
+        "harvest_year",
+        "avg_temp_c",
+        "max_temp_c",
+        "min_temp_c",
+        "avg_humidity_pct",
+        "seasonal_rainfall_mm",
+        "solar_kwh_m2_day",
+        "wind_speed_m_s",
+        "rain_free_days"
+      ],
+      "selection": "rolling-origin validation years; mean RMSE",
+      "conformal_interval": {
+        "nominal_coverage": 0.9,
+        "half_width_t_ha": 3.39354555769933,
+        "calibration_residuals": 2472
+      },
+      "locked_test_metrics": {
+        "mae": 1.2103295826339497,
+        "rmse": 2.1845394950145254,
+        "r2": 0.8974429637525237,
+        "mape": 0.1629107666550157,
+        "bias": -0.2276425716069588,
+        "interval_90": {
+          "coverage": 0.9140127388535032,
+          "mean_width_t_ha": 6.538564229099277
+        },
+        "bootstrap_95": {
+          "mae": {
+            "lower_95": 1.0828373570623107,
+            "upper_95": 1.3482311582795217
+          },
+          "rmse": {
+            "lower_95": 1.8842304744451217,
+            "upper_95": 2.47006494798013
+          },
+          "r2": {
+            "lower_95": 0.8668406520784894,
+            "upper_95": 0.9242380892982481
+          },
+          "mape": {
+            "lower_95": 0.13428368179614575,
+            "upper_95": 0.20529386603820848
+          },
+          "bias": {
+            "lower_95": -0.4507646907597382,
+            "upper_95": 0.03605056561742853
+          }
+        }
+      },
+      "external_metrics": {
+        "mae": 1.2516794293064994,
+        "rmse": 2.0923179328701353,
+        "r2": 0.9122965723181875,
+        "mape": 0.14338603949031425,
+        "bias": -0.5873219805846887,
+        "interval_90": {
+          "coverage": 0.8977635782747604,
+          "mean_width_t_ha": 6.562305579192361
+        },
+        "bootstrap_95": {
+          "mae": {
+            "lower_95": 1.1246373969388397,
+            "upper_95": 1.3833358932838176
+          },
+          "rmse": {
+            "lower_95": 1.803029707660638,
+            "upper_95": 2.376736884975249
+          },
+          "r2": {
+            "lower_95": 0.8863917100337569,
+            "upper_95": 0.9345610240786797
+          },
+          "mape": {
+            "lower_95": 0.1332244408847101,
+            "upper_95": 0.15398762125926835
+          },
+          "bias": {
+            "lower_95": -0.8265231538415428,
+            "upper_95": -0.3397172810094943
+          }
+        }
+      },
+      "deployment_artifact": "yield_weather_only_hindcast_deployment_model.joblib",
+      "deployment_training_years": [
+        2014,
+        2025
+      ]
+    },
+    "combined_hindcast": {
+      "best_model": "Extra trees",
+      "features": [
+        "crop",
+        "division",
+        "season",
+        "soil_texture",
+        "longitude",
+        "latitude",
+        "soil_ph_h2o",
+        "soil_nitrogen_g_kg",
+        "soil_organic_carbon_g_kg",
+        "sand_pct",
+        "silt_pct",
+        "clay_pct",
+        "harvest_year",
+        "previous_yield_t_ha",
+        "previous_yield_gap_years",
+        "avg_temp_c",
+        "max_temp_c",
+        "min_temp_c",
+        "avg_humidity_pct",
+        "seasonal_rainfall_mm",
+        "solar_kwh_m2_day",
+        "wind_speed_m_s",
+        "rain_free_days"
+      ],
+      "selection": "rolling-origin validation years; mean RMSE",
+      "conformal_interval": {
+        "nominal_coverage": 0.9,
+        "half_width_t_ha": 1.3476731923933851,
+        "calibration_residuals": 2472
+      },
+      "locked_test_metrics": {
+        "mae": 0.5202598757078989,
+        "rmse": 1.1325661795167143,
+        "r2": 0.9724340580378276,
+        "mape": 0.08387935138640311,
+        "bias": -0.04562517179665409,
+        "interval_90": {
+          "coverage": 0.910828025477707,
+          "mean_width_t_ha": 2.6943487428810937
+        },
+        "bootstrap_95": {
+          "mae": {
+            "lower_95": 0.4280186963350502,
+            "upper_95": 0.6229984641741614
+          },
+          "rmse": {
+            "lower_95": 0.8166128188938071,
+            "upper_95": 1.4352243121130281
+          },
+          "r2": {
+            "lower_95": 0.954133325048948,
+            "upper_95": 0.985848405454411
+          },
+          "mape": {
+            "lower_95": 0.05820082719166059,
+            "upper_95": 0.1265603184534989
+          },
+          "bias": {
+            "lower_95": -0.1604352035341588,
+            "upper_95": 0.07348353620797013
+          }
+        }
+      },
+      "external_metrics": {
+        "mae": 0.6843317417794028,
+        "rmse": 1.1920431770747977,
+        "r2": 0.9715327716531309,
+        "mape": 0.09390910556618658,
+        "bias": -0.4000541643526834,
+        "interval_90": {
+          "coverage": 0.8626198083067093,
+          "mean_width_t_ha": 2.69460142284075
+        },
+        "bootstrap_95": {
+          "mae": {
+            "lower_95": 0.5951131129975648,
+            "upper_95": 0.7833532300047775
+          },
+          "rmse": {
+            "lower_95": 0.9707124250361161,
+            "upper_95": 1.4017149604766588
+          },
+          "r2": {
+            "lower_95": 0.9597057155749008,
+            "upper_95": 0.9807771938543876
+          },
+          "mape": {
+            "lower_95": 0.08295548198074752,
+            "upper_95": 0.10615840237349004
+          },
+          "bias": {
+            "lower_95": -0.515797496209787,
+            "upper_95": -0.2717083153986551
+          }
+        }
+      },
+      "deployment_artifact": "yield_combined_hindcast_deployment_model.joblib",
+      "deployment_training_years": [
+        2014,
+        2025
+      ]
+    }
+  },
+  "locked_test_not_used_for_selection": true,
+  "limitations": [
+    "NASA POWER daily weather is aggregated with national BARC/AFACI crop-calendar windows; these windows are not district-specific phenology.",
+    "The strict ex-ante model excludes same-season weather because it is unknown at forecast issuance.",
+    "Weather-only and combined observed-weather models are diagnostic hindcasts for RQ3, not operational pre-season forecasts.",
+    "Conformal intervals rely on rolling-validation residual exchangeability, which may fail under source shift.",
+    "The 2024-25 period is retained as a final temporal confirmation set and is not used for model selection."
+  ]
+}

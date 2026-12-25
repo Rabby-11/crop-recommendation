@@ -1,0 +1,11 @@
+proposal_requirement,coverage,evidence_or_limitation
+Five crops,Yes,"aman_rice, boro_rice, maize, potato, wheat"
+District location,Yes,64 harmonized districts
+District crop history,Partial,BBS 2013-14 to 2016-17 and 2018-19 to 2019-20; AgriClimateBD 2022 for four crops
+Yield tonnes per hectare,Yes,Reported or calculated from production and hectares
+Previous yield,Partial,Available only for consecutive district-crop years
+Seasonal weather,Yes with flags,Phenology-based in 2022; canonical crop windows for BBS years; combined maize uses agricultural year
+"Soil pH, nitrogen, organic carbon, texture",Yes,Static SoilGrids 0-5 cm district-centroid estimates
+Suitability label,Yes,BARC upazila crop zoning label
+Unseen-year evaluation,Usable with caution,Six BBS district years with a 2017-18 gap; 2022 is an external check for four crops
+Unseen-district evaluation,Yes,64-district coverage permits grouped holdout testing

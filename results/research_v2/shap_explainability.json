@@ -1,0 +1,18 @@
+{
+  "shap_version": "0.52.0",
+  "recommendation": {
+    "status": "completed",
+    "method": "SHAP TreeExplainer on final pipeline estimator",
+    "explained_rows": 78,
+    "global_features": 20,
+    "local_top_features_per_row": 8
+  },
+  "yield_ex_ante": {
+    "status": "completed",
+    "method": "SHAP TreeExplainer on final pipeline estimator",
+    "explained_rows": 314,
+    "global_features": 17,
+    "local_top_features_per_row": 8
+  },
+  "interpretation_warning": "SHAP explains model behavior and associations; it does not establish causality."
+}

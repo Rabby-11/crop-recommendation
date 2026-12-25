@@ -1,0 +1,63 @@
+{
+  "created": "2026-10-08",
+  "tables": {
+    "district_soilgrids_0_5cm.csv": 64,
+    "crop_recommendation_model_ready.csv": 2796,
+    "district_coordinates.csv": 64,
+    "proposal_coverage_audit.csv": 10,
+    "yield_forecasting_model_ready.csv": 2240,
+    "bbs_extracted/bbs_district_crop_extracted.csv": 3840,
+    "bbs_extracted/bbs_national_reconciliation.csv": 60,
+    "bbs_extracted/bbs_source_files.csv": 9,
+    "nasa_power/bangladesh_64_districts_nasa_power_daily_2013_2025.csv": 303872,
+    "nasa_power/nasa_power_request_manifest.csv": 64,
+    "soilgrids_250m/bangladesh_64_districts_soilgrids_long.csv": 1152,
+    "soilgrids_250m/bangladesh_64_districts_soilgrids_0_30cm.csv": 64,
+    "soilgrids_250m/soilgrids_request_manifest.csv": 72,
+    "barc/barc_source_manifest.csv": 15
+  },
+  "sources": [
+    {
+      "name": "Bangladesh Bureau of Statistics Yearbook of Agricultural Statistics 2015",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2024/12/f393ed9d22e94303ae27f41ff5ef05ad.pdf"
+    },
+    {
+      "name": "Bangladesh Bureau of Statistics Yearbook of Agricultural Statistics 2017",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2024/12/44df01e1fa7e442496cdc35cc9dae0ab.pdf"
+    },
+    {
+      "name": "Bangladesh Bureau of Statistics Yearbook of Agricultural Statistics 2020",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2024/12/4b0a4874dbbf461eb7aebb0a64348c1f.pdf"
+    },
+    {
+      "name": "AgriClimateBD v2",
+      "url": "https://data.mendeley.com/datasets/tb5x9gw2pt/2",
+      "status": "excluded from canonical models because the complete source package and row-level dictionary are not archived"
+    },
+    {
+      "name": "BARC crop zoning",
+      "url": "https://apps.barc.gov.bd/cropzoning/homes/downloads/1"
+    },
+    {
+      "name": "NASA POWER daily point API",
+      "url": "https://power.larc.nasa.gov/docs/services/api/temporal/daily/",
+      "parameters": ["T2M", "T2M_MIN", "T2M_MAX", "RH2M", "PRECTOTCORR", "ALLSKY_SFC_SW_DWN", "WS2M"],
+      "community": "AG",
+      "time_standard": "LST",
+      "coverage": "2013-01-01 through 2025-12-31; 64 district centroids"
+    },
+    {
+      "name": "SoilGrids 2.0",
+      "url": "https://docs.isric.org/globaldata/soilgrids/",
+      "access": "Official WCS 2.0.1",
+      "properties": ["phh2o", "nitrogen", "soc", "sand", "silt", "clay"],
+      "depths": ["0-5cm", "5-15cm", "15-30cm"],
+      "statistics": ["mean", "Q0.5", "Q0.05", "Q0.95"],
+      "coverage": "64 district centroids; 0-30 cm weighted outputs"
+    },
+    {
+      "name": "GADM 4.1 Bangladesh ADM2",
+      "url": "https://gadm.org/download_country.html"
+    }
+  ]
+}
